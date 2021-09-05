@@ -7,6 +7,7 @@ The map is currently required to have the attackers on the Northern side of the 
 This can be found in src/main/resources/maps/map_saloon.yml
 
 # How to configure a map
+### This is currently outdated and will be updated ASAP
 
 ## world_name:
 This is the name of the world which the map is in, unless you use a multiword plugin this is likely the name of the map you downloaded or 'world'
