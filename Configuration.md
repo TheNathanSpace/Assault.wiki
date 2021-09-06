@@ -17,7 +17,7 @@ Coordinates of the lobby spawn in X,Y,Z,Pitch,Yaw
 ### lobby_gamemode: 
 Gamemode for the lobby, can be ADVENTURE, CREATIVE, SURVIVAL, SPECTATOR
 
-### force_lobby_inventory: true
+### force_lobby_inventory:
 If false players can rearrange their inventory.
 
 ### map_list:
