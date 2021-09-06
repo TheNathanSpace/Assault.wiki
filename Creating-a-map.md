@@ -49,26 +49,23 @@ Eg. attacker_base_prot_max_z: 20.
 
 Each colour requires an entry here, by default red & blue. You repeat the below for each side following syntax in example document.
 
-## defender_spawn:
-Coordinates for the defender to spawn at.
+## defender_spawns:
+Coordinates for the defender to spawn at in a list.
 
-## defender_shop: 
-Where the NPC spawns in coordinates.
-
-## defender_bounding_box: 
-Spawn protection, use same as waiting_platform_boundary_box:.
+## defender_bounding_boxes: 
+Spawn protection, use same as waiting_platform_boundary_box But write it as a list
 
 ## objective: 
 Where the star spawns in coordinates.
 
-## attacker_spawn:
-Coordinates for the attacker to spawn.
+## attacker_spawns:
+Coordinates for the attacker to spawn in a list.
 
-## attacker_shop:
-Coordinates for the attacker's NPC to spawn at.
+## item_shops:
+Coordinates for the item shop NPC's to spawn at. List for both Defender and attacker.
 
-## attacker_buff_shop:
-Coordinates for the NPC where you spend gamer points.
+## attacker_buff_shops:
+Coordinates for the NPC where you spend gamer points. Is a list.
 
 ## emerald_spawns:
 Can be a list of coordinates where emeralds will spawn, but can be a singular value in list form.
