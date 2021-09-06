@@ -1,4 +1,5 @@
 # config.yml
+Assault's Config is very sensitive if it is configured incorrecty the plugin will fail to load.
 
 ### Default Config
 
