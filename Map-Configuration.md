@@ -1,5 +1,81 @@
 # Map Configuration
 
+## General Map Configuration
+
+**Note:** Coordinates can take float values and yaw/pitch!
+
+`world_name`: The name of the world to be used as the map. A world's name is the same as a world's directory name.
+
+`waiting_spawn`: The coordinates of the map's waiting area, in `x y z yaw pitch`. This is where players will spawn when they are moved to the game world before the game's building phase starts.
+
+`delete_waiting_platform`: Whether or not the waiting area defined in `waiting_platform_bounding_box` should be deleted when the game starts and players are moved out of it.
+
+`waiting_platform_bounding_box`: A list of **two** coordinates representing opposite corners of the waiting area. When `delete_waiting_platform` is enabled, everything within these corners will be removed when the game starts.
+
+`void_enabled`: Whether or not players should be killed when they go below `voidLevel`.
+
+`void_level`: The minimum y-value players can place blocks. When `void_enabled` is true, players below this y-value will be killed.
+
+`building_time`: Number of seconds the building phase will take.
+
+`building_coins`: Number of coins players will have during the building phase.
+
+`attack_time_limit`: The number of seconds each round of the attack phase will take.
+
+`first_to_five_stars_time_limit`: The number of seconds each round of the attack phase will take when the First to Five Stars game modifier is enabled.
+
+`border_x`: The center-line between the two map bases. Players will not be able to cross this line and go between the two sides of the map.
+
+`max_z`: The maximum z-value players can move and place blocks.
+
+`min_z`: The minimum z-value players can move and place blocks.
+
+`max_y`: The maximum y-value players can place blocks.
+
+`attacker_base_prot_max_z`: The maximum z-value the attacker's spawn protection will extend to. Defenders will not be able to move, attack, or place blocks into this area.
+
+`emerald_spawn_delay`: The number of seconds in-between each emerald spawn.
+
+`placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
+
+`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
+
+## Map Bases Configuration
+
+The map bases takes the form of a list of [maps](https://www.javatpoint.com/yaml-mapping) of maps. It sounds complex but if you just copy the pre-made map configs you should be fine.
+
+`bases`: A list of team colors. Currently, you can only use `RED` and `BLUE`.
+
+`RED`/`BLUE`: A map of maps. Holds all of the values for the `RED` base. The `RED` is the base that `RED` is **defending**.
+
+`defender_spawns`: A list of coordinates representing the defending team's spawn-points. When someone spawns, the game will choose a random point from this list.
+
+`defender_bounding_boxes`: A list of lists representing the spawn protection bounding boxes for each defender spawn-point. Inside each main list item should be two inner list items, each representing opposite corners of the bounding box. Attackers will not be able to move, attack, or place blocks into this area.
+
+`objective`: The coordinates of the attacker's objective, the nether star. A nether star will be spawned in this location.
+
+`attacker_spawns`: A list of coordinates representing the attacking team's spawn-points. When someone spawns, the game will choose a random point from this list.
+
+`attacker_buff_shops`: A list of coordinates representing the locations of the attacking team's buff shop NPCs.
+
+`item_shops`: A list of coordinates representing the locations of the base's item shop NPCs. There is no difference between attacker and defender item shops.
+
+`emerald_spawns`: A list of coordinates representing the emerald spawn-points.
+
+## Map Orientation
+
+When orienting the map, the bases should be oriented like this:
+
+- Defenders: South end (+Z)
+
+- Attackers: North end (-Z)
+
+`border_x` should be a line running in-between the two bases.
+
+## Example Map Configuration
+
+The plugin comes with the config for the map Saloon, which can be found at `/plugins/Assault/maps/map_saloon.yml`. It can be viewed below.
+
 ```
 world_name: saloon
 
@@ -81,73 +157,3 @@ breakable_blocks:
   - RED_ROSE
   - WEB
 ```
-
-## Explanation
-
-**Note:** Coordinates can take float values and yaw/pitch!
-
-`world_name`: The name of the world to be used as the map. A world's name is the same as a world's directory name.
-
-`waiting_spawn`: The coordinates of the map's waiting area, in `x y z yaw pitch`. This is where players will spawn when they are moved to the game world before the game's building phase starts.
-
-`delete_waiting_platform`: Whether or not the waiting area defined in `waiting_platform_bounding_box` should be deleted when the game starts and players are moved out of it.
-
-`waiting_platform_bounding_box`: A list of **two** coordinates representing opposite corners of the waiting area. When `delete_waiting_platform` is enabled, everything within these corners will be removed when the game starts.
-
-`void_enabled`: Whether or not players should be killed when they go below `voidLevel`.
-
-`void_level`: The minimum y-value players can place blocks. When `void_enabled` is true, players below this y-value will be killed.
-
-`building_time`: Number of seconds the building phase will take.
-
-`building_coins`: Number of coins players will have during the building phase.
-
-`attack_time_limit`: The number of seconds each round of the attack phase will take.
-
-`first_to_five_stars_time_limit`: The number of seconds each round of the attack phase will take when the First to Five Stars game modifier is enabled.
-
-`border_x`: The center-line between the two map bases. Players will not be able to cross this line and go between the two sides of the map.
-
-`max_z`: The maximum z-value players can move and place blocks.
-
-`min_z`: The minimum z-value players can move and place blocks.
-
-`max_y`: The maximum y-value players can place blocks.
-
-`attacker_base_prot_max_z`: The maximum z-value the attacker's spawn protection will extend to. Defenders will not be able to move, attack, or place blocks into this area.
-
-`emerald_spawn_delay`: The number of seconds in-between each emerald spawn.
-
-`placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
-
-`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
-
-## Map Bases
-
-The map bases takes the form of a list of [maps](https://www.javatpoint.com/yaml-mapping) of maps. It sounds complex but if you just copy the pre-made map configs you should be fine.
-
-`bases`: A list of team colors. Currently, you can only use `RED` and `BLUE`.
-
-`RED`/`BLUE`: A map of maps. Holds all of the values for the `RED` base. The `RED` is the base that `RED` is **defending**.
-
-`defender_spawns`: A list of coordinates representing the defending team's spawn-points. When someone spawns, the game will choose a random point from this list.
-
-`defender_bounding_boxes`: A list of lists representing the spawn protection bounding boxes for each defender spawn-point. Inside each main list item should be two inner list items, each representing opposite corners of the bounding box. Attackers will not be able to move, attack, or place blocks into this area.
-
-`objective`: The coordinates of the attacker's objective, the nether star. A nether star will be spawned in this location.
-
-`attacker_spawns`: A list of coordinates representing the attacking team's spawn-points. When someone spawns, the game will choose a random point from this list.
-
-`attacker_buff_shops`: A list of coordinates representing the locations of the attacking team's buff shop NPCs.
-
-`item_shops`: A list of coordinates representing the locations of the base's item shop NPCs. There is no difference between attacker and defender item shops.
-
-`emerald_spawns`: A list of coordinates representing the emerald spawn-points.
-
-# Requirements
-
-The map is currently required to have the attackers on the Northern side of the map, and defence on the Southern side.
-
-# Example Map Configuration
-
-The plugin comes with the config for the map Saloon, which can be found at `/plugins/Assault/maps/map_saloon.yml`.
