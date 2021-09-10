@@ -19,6 +19,8 @@ map_list:
   - map_saloon
 ```
 
+## Explanation
+
 `lobby_world`: The name of the world to be used as the lobby. A world's name is the same as a world's directory name.
 
 `lobby_spawn`: The coordinates of the lobby's spawn-point, in `x y z yaw pitch`. Can take float values.
