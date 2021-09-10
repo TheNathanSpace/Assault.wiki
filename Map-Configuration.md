@@ -148,6 +148,6 @@ The map bases takes the form of a list of [maps](https://www.javatpoint.com/yaml
 
 The map is currently required to have the attackers on the Northern side of the map, and defence on the Southern side.
 
-# Example Config
+# Example Map Configuration
 
-This can be found in src/main/resources/maps/map_saloon.yml
+The plugin comes with the config for the map Saloon, which can be found at `/plugins/Assault/maps/map_saloon.yml`.
