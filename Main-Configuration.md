@@ -1,6 +1,4 @@
-# Main Config 
-
-## `config.yml`
+# `config.yml`
 
 The main config file is found in `config.yml`. In your server directory, it's located at `/plugins/Assault/config.yml`. Here's the default config:
 
