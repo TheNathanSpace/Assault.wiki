@@ -17,4 +17,4 @@ When defending you get a constant supply of money as is the attacker, and have a
 ## Who Wins?
 There are two methods of winning in the current game: If pregame you select the first to 5 Stars modifier then the first team to gain 5 stars will win. Otherwise by default the team that has scored in the least time wins!
 
-* This value is configurable but the default remains per 20 seconds.
+*\ This value is configurable but the default remains per 20 seconds.
