@@ -72,6 +72,27 @@ When orienting the map, the bases should be oriented like this:
 
 `border_x` should be a line running in-between the two bases.
 
+## Team Colors
+
+Although the example uses `RED` and `BLUE` teams, you can use any of the 16 main Minecraft colors. You can find them on the wiki [here](https://minecraft.fandom.com/wiki/Formatting_codes). Here's a list:
+
+* `BLACK`
+* `DARK_BLUE`
+* `DARK_GREEN`
+* `DARK_AQUA`
+* `DARK_RED`
+* `DARK_PURPLE`
+* `GOLD`
+* `GRAY`
+* `DARK_GRAY`
+* `BLUE`
+* `GREEN`
+* `AQUA`
+* `RED`
+* `LIGHT_PURPLE`
+* `YELLOW`
+* `WHITE`
+
 ## Example Map Configuration
 
 The plugin comes with the config for the map Saloon, which can be found at `/plugins/Assault/maps/map_saloon.yml`. It can be viewed below.
