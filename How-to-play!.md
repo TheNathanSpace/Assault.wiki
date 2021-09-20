@@ -1,27 +1,52 @@
-# How to play!
+# How to Play!
 
-When playing assault your objective is to defend your star and take your opponents.
+The premise of Assault is two opposing teams build defenses around their base, then take turns assaulting each other’s bases. When the game starts, you’ll be assigned to one of two teams. The game takes place over two phases, the Building phase and Attacking phase.
 
-## Building round
+## Building Phase
 
-In the first round which lasts 3 minutes by default, you will have time to purchase blocks for defence using a pool of 100 coins. You then have to place a defence to protect your star against the enemy team.
+During the Building phase, both teams build their defenses at the same time. Each player starts with 100 coins (configurable), which they can use to buy blocks to defend their base. The objective of the attackers is to get to your Nether Star, so focus your defenses around protecting that.
 
-## Attacking
+The Building phase lasts for 3 minutes (configurable). When the Building phase is done, the Attacking phase begins!
 
-When attacking you have 8 minutes (unless pre game an option was selected to have unlimited time) to capture the star. When doing so you spawn on the Northern side of the map and have to go to the defenders base and stand on the star, upon doing so you complete the round. You have an amount of coins which is going up constantly allowing you to purchase blocks, tools, potions, & weapons. Emeralds also spawn in a predetermined location in the map which spawns emeralds every 20 seconds*, when you have 4 emeralds you can purchase obsidian or TnT. You also get 'gamer points' for getting kills, you can then spend these on team wide buffs at the buff NPC. After a while you can toggle your vote to forfeit by running /forfeit. If a majority is reached your team will admit to losing.
+## Attacking Phase
 
-## Defending
+During the Attacking phase, each team defends their Nether Star while the opposing team attacks them, one at a time. The attacking team's goal is to reach the Nether Star. After all rounds are completed, the team with the fastest attacking time wins!
 
-When defending you get a constant supply of money as is the attacker, and have access to emeralds too. Your objective however is to hinder or prevent the capture of the star, you can do this by PvP, placing blocks, or even playing mind games with them.
+### Resources
 
-## Who Wins?
-There are two methods of winning in the current game: If pregame you select the first to 5 Stars modifier then the first team to gain 5 stars will win. Otherwise by default the team that has scored in the least time wins!
+#### Coins
+- Every player gets 8 coins every 5 seconds.
+- Players also get coins by killing players on the enemy team.
+- Coins are used to purchase items from the NPC item shop. Items can be used for combat, utility, or bolstering defenses.
 
-*\ This value is configurable but the default remains per 20 seconds.
+#### Gamer Points (GP)
+- Gamer Points are shared among the entire attacking team.
+- Attackers get 1 GP when they kill a defender, which is deposited into the team GP bank. Gamer Points can be used by anyone on the team to purchase team-wide buffs from the NPC team buff shop. Defenders do not get GP.
+
+##### Team Buffs
+
+ - Haste (II)
+ - Speed (II)
+ - Healing (Regeneration II)
+ - Protection (I)
+ - Sharpness (I)
+ - Double Jump
+
+#### Emeralds
+- Emeralds spawn every 20 seconds (configurable) at specific points on the map.
+- Players can pick up emeralds and use them to purchase very powerful items: obsidian and TNT.
+
+### Other
+
+- Attacking rounds last 8 minutes (configurable).
+- Players can vote to forfeit using the `/forfeit` command. If >2/3 of the team has voted to forfeit, the round will end.
+- Tools stay with you when you die/respawn—you only need to buy them once. You can upgrade axes and pickaxes with coins in the item shop, and they're downgraded when you die.
+- Players cannot enter off-limit areas, including enemy spawn areas and map bases that their team shouldn't be in.
+- Combat type (1.8 vs. 1.9+) depends on the server's version.
 
 ## Modifiers
 
-There are a few modifiers that change gameplay. Players vote for modifiers before the building phase starts. To be enabled, a modifier must have 2/3 of the total player's votes.
+There are a few modifiers that change gameplay. Players vote for modifiers before the building phase starts. To be enabled, a modifier must have >1/2 of the total player's votes.
 
 ### Unlimited Time
 
