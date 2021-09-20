@@ -18,3 +18,21 @@ When defending you get a constant supply of money as is the attacker, and have a
 There are two methods of winning in the current game: If pregame you select the first to 5 Stars modifier then the first team to gain 5 stars will win. Otherwise by default the team that has scored in the least time wins!
 
 *\ This value is configurable but the default remains per 20 seconds.
+
+## Commands
+
+`assaulthelp`: Explains commands.
+
+`all <message>`: Send a chat message to everybody in the game (both teams).
+
+`respawn`: Kills your player and respawns you (useful if you're stuck).
+
+`forfeit`: Toggles your vote for your team to forfeit.
+
+`assaultadmin`: A developer utility command I use for testing.
+
+ - `assaultadmin attack`: Start the attack phase (while in the building phase).
+
+ - `assaultadmin [coins/gp] <amount>`: Add coins or GP to your player.
+
+Command permissions are simple: `assault.command.[command_name]`.
