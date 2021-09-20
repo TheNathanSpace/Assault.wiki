@@ -19,6 +19,18 @@ There are two methods of winning in the current game: If pregame you select the 
 
 *\ This value is configurable but the default remains per 20 seconds.
 
+## Modifiers
+
+There are a few modifiers that change gameplay. Players vote for modifiers before the building phase starts. To be enabled, a modifier must have 2/3 of the total player's votes.
+
+### Unlimited Time
+
+This modifier removes the normal attack round time limit (default of 8 minutes). Attack rounds will never end unless the star is captured or a team forfeits or disconnects.
+
+### First to 5 Stars
+
+This modifier makes it so attackers must reach the defender star five times instead of just once. The attack round time limit can be set separately for when this is enabled with `first_to_five_stars_time_limit`.
+
 ## Commands
 
 `assaulthelp`: Explains commands.
