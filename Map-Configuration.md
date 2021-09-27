@@ -20,6 +20,14 @@
 
 `building_coins`: Number of coins players will have during the building phase.
 
+`flat_coins_on_kill`: Whether or not players are awarded a flat amount of coins when they kill a player.
+
+`coins_on_kill`: The number of coins players are awarded on a kill when `flat_coins_on_kill` is enabled.
+
+`percent_coins_on_kill`: Whether or not players are awarded a percentage of their victim's coins when they kill a player.
+
+`rate_on_kill`: The fraction of their victim's coins players are awarded on a kill when `percent_coins_on_kill` is enabled.
+
 `attack_time_limit`: The number of seconds each round of the attack phase will take.
 
 `first_to_five_stars_time_limit`: The number of seconds each round of the attack phase will take when the First to Five Stars game modifier is enabled.
@@ -111,6 +119,11 @@ void_level: 70.
 
 building_time: 180
 building_coins: 100
+
+flat_coins_on_kill: false
+coins_on_kill: 0
+percent_coins_on_kill: true
+rate_on_kill: 0.2
 
 attack_time_limit: 480
 first_to_five_stars_time_limit: 480
