@@ -28,6 +28,8 @@
 
 `rate_on_kill`: The fraction of their victim's coins players are awarded on a kill when `percent_coins_on_kill` is enabled.
 
+`coin_cap`: The maximum amount of coins players can hold at one time. This only applies in the Attacking phase.
+
 `attack_time_limit`: The number of seconds each round of the attack phase will take.
 
 `first_to_five_stars_time_limit`: The number of seconds each round of the attack phase will take when the First to Five Stars game modifier is enabled.
@@ -124,6 +126,8 @@ flat_coins_on_kill: false
 coins_on_kill: 0
 percent_coins_on_kill: true
 rate_on_kill: 0.2
+
+coin_cap: 0
 
 attack_time_limit: 480
 first_to_five_stars_time_limit: 480
