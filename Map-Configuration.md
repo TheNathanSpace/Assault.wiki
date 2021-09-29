@@ -46,6 +46,10 @@
 
 `emerald_spawn_delay`: The number of seconds in-between each emerald spawn.
 
+`enable_placeable_blocks`: Whether or not the `placeable_blocks` list is used. If disabled, any block can be placed.
+
+`enable_breakable_blocks`: Whether or not the `breakable_blocks` list is used. If disabled, any block can be broken.
+
 `placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
 
 `breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
@@ -122,6 +126,9 @@ void_level: 70.
 building_time: 180
 building_coins: 100
 
+give_coin_delay: 5.0
+give_coin_amount: 8
+
 flat_coins_on_kill: false
 coins_on_kill: 0
 percent_coins_on_kill: true
@@ -141,6 +148,30 @@ max_y: 122.
 
 attacker_base_prot_max_z: 20.
 
+emerald_spawn_delay: 20
+
+enable_placeable_blocks: false
+enable_breakable_blocks: true
+
+# https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html
+placeable_blocks:
+  - WOOL
+  - STAINED_CLAY
+  - STAINED_GLASS
+  - WOOD
+  - COBBLESTONE
+  - WEB
+  - GRAVEL
+  - CACTUS
+  - TORCH
+
+breakable_blocks:
+  - DEAD_BUSH
+  - CACTUS
+  - RED_ROSE
+  - WEB
+  - TORCH
+
 # This refers to the base that each team is DEFENDING.
 bases:
   - RED:
@@ -150,7 +181,8 @@ bases:
       defender_bounding_boxes:
         - - -31. 0. 85.
           - -26. 255. 81.
-      objective: -21.5 111.5 74.5
+      objectives:
+        - -21.5 111.5 74.5
       attacker_spawns:
         - -22.5 106. 11.5 0. 0.
       attacker_buff_shops:
@@ -167,7 +199,8 @@ bases:
       defender_bounding_boxes:
         - - 26. 0. 85.
           - 31. 255. 81.
-      objective: 35.5 111.5 74.5
+      objectives:
+        - 35.5 111.5 74.5
       attacker_spawns:
         - 34.5 106. 11.5 0. 0.
       attacker_buff_shops:
@@ -177,21 +210,4 @@ bases:
         - 27.5 111.06250 82.5 -65. 0.
       emerald_spawns:
         - 40.5 106.5 58.5
-
-# https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html
-placeable_blocks:
-  - WOOL
-  - STAINED_CLAY
-  - STAINED_GLASS
-  - WOOD
-  - COBBLESTONE
-  - WEB
-  - GRAVEL
-  - CACTUS
-
-breakable_blocks:
-  - DEAD_BUSH
-  - CACTUS
-  - RED_ROSE
-  - WEB
 ```
