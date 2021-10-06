@@ -50,9 +50,29 @@
 
 `enable_breakable_blocks`: Whether or not the `breakable_blocks` list is used. If disabled, any block can be broken.
 
-`placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
+`placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
-`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html).
+`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+
+### A note on `Material` lists
+
+Assault will also accept `Material`s from older (pre-1.13) versions (found [here](https://helpch.at/docs/1.8/index.html?org/bukkit/Material.html)). In modern versions, if you want to use a colored block (like `WOOL`), it will have 16 different `Material` types (`WHITE_WOOL`, `GREEN_WOOL`, etc.). Instead of putting all of those in the config file, just put `WOOL`, and the plugin will interpret it to mean every color of wool.
+
+This works for any of the following:
+
+* `BANNER`
+* `BED`
+* `CARPET`
+* `CONCRETE`
+* `CONCRETE_POWDER`
+* `GLAZED_TERRACOTTA`
+* `STAINED_CLAY`/`TERRACOTTA`
+* `STAINED_GLASS`
+* `THIN_GLASS`/`STAINED_GLASS_PANE`
+* `WALL_BANNER`
+* `WOOL`
+
+Since different color teams have different color blocks, you cannot limit placeable/breakable blocks to certain colors.
 
 ## Map Bases Configuration
 
