@@ -52,7 +52,7 @@
 
 `placeable_blocks`: A list of `Material`s representing blocks players can place. See [this list of `Material`s](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 
-`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+`breakable_blocks`: A list of `Material`s representing blocks players can break. See [this list of `Material`s](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html). You can put `NONE` as the only item in the list to keep them from breaking everything.
 
 ### A note on `Material` lists
 
