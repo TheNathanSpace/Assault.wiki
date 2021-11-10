@@ -1,5 +1,9 @@
 # Map Configuration
 
+## Assault Map Maker
+
+I've made a Fabric mod to aid with setting up the map config file, since it can be tedious. You can find the download in [Releases](https://github.com/TheKingElessar/Assault/releases/tag/v0.14.0). It's for Fabric 1.17. `/switchmaps <mapname>` is the first command, and then it'll kind of walk you through the rest. Shoot me a message if you have questions about using it.
+
 ## General Map Configuration
 
 **Note:** Coordinates can take float values and yaw/pitch!
